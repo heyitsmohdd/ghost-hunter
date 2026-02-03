@@ -1,0 +1,35 @@
+{
+  "name": "ghost-hunter",
+  "version": "1.0.0",
+  "description": "A CLI tool that detects unused exports in TypeScript monorepos",
+  "main": "dist/cli.js",
+  "bin": {
+    "ghost-hunter": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "dev": "tsc && node dist/cli.js"
+  },
+  "keywords": [
+    "typescript",
+    "static-analysis",
+    "dead-code",
+    "unused-exports",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "ts-morph": "^21.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.6",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
